@@ -1,0 +1,26 @@
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.employee-table th,
+.employee-table td {
+  border: 1px solid #453e79;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.employee-table thead th:hover {
+  background-color: #d12626;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #29621d;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #1e8795;
+}
